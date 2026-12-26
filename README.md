@@ -1,6 +1,6 @@
 # Mobile Game Product Portfolio — Demir Ferit Lübiç
 
-Final-year Engineering M.Sc. student (Politecnico di Torino) focused on mobile game product analysis: feature design, experimentation and player retention.
+Final-year Engineering M.Sc. student in Politecnico di Torino who is focused on mobile game product analysis, feature design, experimentation and player retention.
 
 
 1. Toon Blast — Crown Rush: Comeback Assist Feature Proposal
