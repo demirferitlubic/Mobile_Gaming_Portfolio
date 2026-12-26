@@ -16,6 +16,7 @@ Experiment design: Triggered randomization after the extra-move purchase decisio
 Decision rule: Prioritize only if eligible-player share and retry uplift clear a defined threshold (e.g. 10% of weekly players with +5 pp, or 5% with +10 pp). Under the baseline assumptions (5%, +5 pp) it falls short → validate real reach before building.
 
 
+
 2. Cookie Cats — A/B Test: Gate Placement & Retention
 
 Data analysis · Python (pandas, SciPy, statsmodels) · Excel
