@@ -15,6 +15,8 @@ Experiment design: Triggered randomization after the extra-move purchase decisio
 
 Decision rule: Prioritize only if eligible-player share and retry uplift clear a defined threshold (e.g. 10% of weekly players with +5 pp, or 5% with +10 pp). Under the baseline assumptions (5%, +5 pp) it falls short → validate real reach before building.
 
+Files: [Case study (PDF)](toon-blast-crown-rush/Toon_Blast_Crown_Rush_Case_Study.pdf) · [Project folder](toon-blast-crown-rush)
+
 
 
 2. Cookie Cats — A/B Test: Gate Placement & Retention
@@ -28,6 +30,8 @@ Result: Moving the gate to level 40 lowered D7 retention from 19.02% to 18.20% (
 Validity check: Potential sample ratio mismatch (SRM) under an assumed 50:50 split (p = 0.009).
 
 Recommendation: Keep the gate at level 30 provisionally; verify the assignment process before treating the result as causal. Next step: test levels 30 / 35 / 40 with monetization metrics (payer conversion, ARPDAU).
+
+Files: [Report (PDF)](cookie-cats-ab-test/Cookie_Cats_Product_Analysis.pdf) · [Python notebook](cookie-cats-ab-test/Cookie_Cats_AB_Testing.ipynb) · [Excel analysis](cookie-cats-ab-test/Cookie_Cats_Analysis.xlsx) · [Project folder](cookie-cats-ab-test)
 
 
 Independent projects. Not affiliated with or endorsed by any company; no internal company data was used, data set used for Cookie Cats is present online.
