@@ -3,7 +3,7 @@
 Final-year Engineering M.Sc. student (Politecnico di Torino) focused on mobile game product analysis: feature design, experimentation and player retention.
 
 
-1. Toon Blast — Crown Rush: Comeback Assist Feature Proposal
+# 1. Toon Blast — Crown Rush: Comeback Assist Feature Proposal
 
 Product case study · Feature design · A/B test design · Opportunity sizing
 
@@ -17,7 +17,7 @@ Decision rule: Prioritize only if eligible-player share and retry uplift clear a
 
 
 
-2. Cookie Cats — A/B Test: Gate Placement & Retention
+# 2. Cookie Cats — A/B Test: Gate Placement & Retention
 
 Data analysis · Python (pandas, SciPy, statsmodels) · Excel
 
